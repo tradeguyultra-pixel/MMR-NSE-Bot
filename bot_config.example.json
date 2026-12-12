@@ -1,0 +1,19 @@
+{
+  "email_alerts": {
+    "enabled": false,
+    "smtp_email": "your_email@gmail.com",
+    "smtp_app_password": "YOUR_16_CHAR_APP_PASSWORD",
+    "recipients": [
+      "your_email@gmail.com"
+    ]
+  },
+  "telegram_alerts": {
+    "enabled": true,
+    "bot_username": "@MMR_NSE_bot",
+    "bot_token": "PASTE_YOUR_BOTFATHER_TOKEN_HERE",
+    "admin_chat_id": "",
+    "public_mode": true,
+    "require_otp": false,
+    "max_scans_per_user_per_day": 30
+  }
+}

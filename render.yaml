@@ -1,0 +1,13 @@
+services:
+  - type: worker
+    name: mmr-nse-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python run_public_bot.py
+    envVars:
+      - key: TG_BOT_TOKEN
+        sync: false
+      - key: TG_BOT_USERNAME
+        value: "@MMR_NSE_bot"
+      - key: PYTHON_VERSION
+        value: "3.12.3"

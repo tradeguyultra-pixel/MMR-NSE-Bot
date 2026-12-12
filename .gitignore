@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.parquet
+results/*.xlsx
+logs/*.log
+bot_config.json
+.env
